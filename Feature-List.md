@@ -14,7 +14,7 @@
 
 5. **Commenting on/reacting** to other user's posts and comments - 08/22/2023
       * Users can interact with their friends by writing comments, editing them, and deleting them
-      * Users can simply show their feelings towards another post by leaving a reaction through an emoji (thumbs up/like, thumbs down/dislike, laugh, cry, angry, surprise) 
+      * Users can simply show their feelings towards another post by leaving a reaction through an emoji (thumbs up/like, heart/love, thumbs down/dislike, laugh, cry, angry, surprise) 
 
 6. **News feed** - 08/24/2023
       * Users can see all the posts made by their friends, in chronological order
