@@ -82,3 +82,16 @@
 | updated_at      | datetime      | not null              |
 
 * many-to-many joins table, where both `user_id` and `friend_id` reference users
+
+## **News Feed**
+
+| **Column Name** | **Data Type** |      **Details**      |
+|-----------------|---------------|-----------------------|
+| id              | bigint        | not null, primary key |
+| post_id         | integer       | not null              |
+| author_id       | integer       | not null              |
+| created_at      | datetime      | not null              |
+| updated_at      | datetime      | not null              |
+
+* `post_id` references posts
+* `author_id` references users
