@@ -42,6 +42,7 @@
 |-------------------|---------------|-----------------------|
 | id                | bigint        | not null, primary key |
 | commenter_id      | integer       | not null, indexed     |
+| body              | string        | not null              |
 | post_id           | integer       | not null, indexed     |
 | parent_comment_id | integer       |                       |
 | created_at        | datetime      | not null              |
