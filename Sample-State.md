@@ -1,5 +1,6 @@
 ## Sample State
 
+```JavaScript
 {
     entities: {
         posts: {
@@ -117,3 +118,4 @@
     },
     session: { currentUserId: 2 }
 }
+```
