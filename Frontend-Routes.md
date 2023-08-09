@@ -7,12 +7,12 @@
 ***
 ## Frontend Routes
 
-* `/feed`: News Feed
+* `/feed` - News Feed
     * Essentially an index page of all posts of user's friends
-* `/users/:userId`: User's Profile Page
-* `/signup`: Sign-up Page 
+* `/users/:userId` - User's Profile Page
+* `/signup` - Sign-up Page 
     * Default page when there is no current user
-* `/login`: Log-in Page
-* `/posts/new`: New Post Form
-* `/posts/:postId`: Post Show Page
-* `/posts/:postId/edit`: Post Update Page
+* `/login` - Log-in Page
+* `/posts/new` - New Post Form
+* `/posts/:postId` - Post Show Page
+* `/posts/:postId/edit` - Post Update Page
