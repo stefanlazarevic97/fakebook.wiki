@@ -1,3 +1,7 @@
+# HTML
+
+* `GET /` - `StaticPagesController#FrontendIndex`
+
 # API Endpoints
 
 ## Users
