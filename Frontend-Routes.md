@@ -10,10 +10,7 @@
 * `/feed` - News Feed
     * Essentially an index page of all posts of user's friends
 * `/users/:userId` - User's Profile Page
-* `/signup` - Sign-up Page 
-    * Default page when there is no current user
-* `/login` - Log-in Page
-* `/posts/new` - New Post Form
+* `/` - Log-in Page when there is no current user, otherwise News Feed
 * `/posts/:postId` - Post Show Page
 * `/posts/:postId/edit` - Post Update Page
 * `/friends` - Friends Index Page
