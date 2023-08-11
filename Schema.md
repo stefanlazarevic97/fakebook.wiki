@@ -85,16 +85,3 @@
 
 * many-to-many joins table, where both `user_id` and `friend_id` reference users
 * `accepted` indicates whether the user associated with `friend_id` has accepted the friend request from the user associated with `user_id`
-
-## **`news feed`**
-
-| **Column Name** | **Data Type** |      **Details**      |
-|-----------------|---------------|-----------------------|
-| id              | bigint        | not null, primary key |
-| post_id         | integer       | not null              |
-| author_id       | integer       | not null              |
-| created_at      | datetime      | not null              |
-| updated_at      | datetime      | not null              |
-
-* `post_id` references posts
-* `author_id` references users
