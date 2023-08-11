@@ -79,10 +79,12 @@
 | id              | bigint        | not null, primary key |
 | user_id         | integer       | not null              |
 | friend_id       | integer       | not null              |
+| accepted        | boolean       | not null              |
 | created_at      | datetime      | not null              |
 | updated_at      | datetime      | not null              |
 
 * many-to-many joins table, where both `user_id` and `friend_id` reference users
+* `accepted` indicates whether the user associated with `friend_id` has accepted the friend request from the user associated with `user_id`
 
 ## **News Feed**
 
