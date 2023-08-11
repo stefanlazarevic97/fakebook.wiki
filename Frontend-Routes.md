@@ -16,3 +16,5 @@
 * `/posts/new` - New Post Form
 * `/posts/:postId` - Post Show Page
 * `/posts/:postId/edit` - Post Update Page
+* `/friends` - Friends Index Page
+* `/friends/requests` - Unresolved friend requests
