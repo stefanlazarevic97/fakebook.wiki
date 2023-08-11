@@ -1,4 +1,4 @@
-## **Users**
+## **`users`**
 
 | **Column Name** | **Data Type** |                     **Details**                     |
 |-----------------|---------------|-----------------------------------------------------|
@@ -19,7 +19,7 @@
 * `has_many :reacted_comments`
 * `has_many :friends`
 
-## **Posts**
+## **`posts`**
 
 
 | **Column Name** | **Data Type** |                  **Details**                 |
@@ -36,7 +36,7 @@
 * `has_many :reactions`
 * `has_many :comments`
 
-## **Comments**
+## **`comments`**
 
 |  **Column Name**  | **Data Type** |      **Details**      |
 |-------------------|---------------|-----------------------|
@@ -55,7 +55,7 @@
 * index on `post_id`
 * `has_many :reactions`
 
-## **Reactions**
+## `reactions`**
 
 | **Column Name** | **Data Type** |      **Details**      |
 |-----------------|---------------|-----------------------|
@@ -72,7 +72,7 @@
 * `reacted_id` references posts or comments, with a uniqueness constraint on the combination of `reacted_type` and `reacted_id`, because a user can react to a post with `id = 1` and a comment with `id = 1` but cannot react to the same post more than once
 * `reacted_type` indicated whether the content being reacted to is a post or a comment
 
-## **Friends**
+## **`friends`**
 
 | **Column Name** | **Data Type** |      **Details**      |
 |-----------------|---------------|-----------------------|
@@ -86,7 +86,7 @@
 * many-to-many joins table, where both `user_id` and `friend_id` reference users
 * `accepted` indicates whether the user associated with `friend_id` has accepted the friend request from the user associated with `user_id`
 
-## **News Feed**
+## **`news feed`**
 
 | **Column Name** | **Data Type** |      **Details**      |
 |-----------------|---------------|-----------------------|
