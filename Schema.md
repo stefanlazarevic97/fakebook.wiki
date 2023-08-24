@@ -72,14 +72,14 @@
 * `reacted_id` references posts or comments, with a uniqueness constraint on the combination of `reacted_type` and `reacted_id`, because a user can react to a post with `id = 1` and a comment with `id = 1` but cannot react to the same post more than once
 * `reacted_type` indicated whether the content being reacted to is a post or a comment
 
-## **`friends`**
+## **`friendships`**
 
 | **Column Name** | **Data Type** |      **Details**      |
 |-----------------|---------------|-----------------------|
 | id              | bigint        | not null, primary key |
 | user_id         | integer       | not null              |
 | friend_id       | integer       | not null              |
-| accepted        | boolean       | not null              |
+| status          | boolean       | not null              |
 | created_at      | datetime      | not null              |
 | updated_at      | datetime      | not null              |
 
