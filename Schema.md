@@ -55,22 +55,22 @@
 * index on `post_id`
 * `has_many :reactions`
 
-## `reactions`**
+## `reactions`
 
 | **Column Name** | **Data Type** |      **Details**      |
 |-----------------|---------------|-----------------------|
 | id              | bigint        | not null, primary key |
 | reaction_type   | string        | not null              |
-| reactor_id      | integer       | not null, indexed     |
-| reacted_id      | integer       | not null, indexed     |
-| reacted_type    | string        | not null              |
+| reactor_id      | bigint        | not null, indexed     |
+| reactable_type  | string        | not null              |
+| reactable_id    | string        | not null              |
 | created_at      | datetime      | not null              |
 | updated_at      | datetime      | not null              |
 
 * `reaction_type` is a thumbs up, a thumbs down, a heart, a sad emoji, etc.
 * `reactor_id` references users, `belongs_to :reactor`
-* `reacted_id` references posts or comments, with a uniqueness constraint on the combination of `reacted_type` and `reacted_id`, because a user can react to a post with `id = 1` and a comment with `id = 1` but cannot react to the same post more than once
-* `reacted_type` indicated whether the content being reacted to is a post or a comment
+* `reactable_id` references posts or comments, with a uniqueness constraint on the combination of `reacted_type` and `reacted_id`, because a user can react to a post with `id = 1` and a comment with `id = 1` but cannot react to the same post more than once
+* `reactable_type` indicated whether the content being reacted to is a post or a comment
 
 ## **`friendships`**
 
